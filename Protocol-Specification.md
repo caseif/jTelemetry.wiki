@@ -1,4 +1,4 @@
-# jTelemetry Protocol Specification
+# jTelemetry Protocol Specification 1.0
 
 ## Table Of Contents
 
@@ -19,8 +19,7 @@ All protocol payloads are prefixed with the 4-byte magic number `0xB000B1E5`, be
 
 ### Protocol Revision
 
-4 bytes immediately following the magic number are reserved for the protocol revision, stored as a signed integer. The
-current revision may be found in the `PROTOCOL_REVISION` constant of the `JTelemetry` class.
+4 bytes immediately following the magic number are reserved for the protocol revision, stored as a signed integer. The current revision is `1`.
 
 ### Data Entries
 
