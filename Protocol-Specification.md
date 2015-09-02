@@ -2,12 +2,12 @@
 
 ## Table Of Contents
 
-- [Payload Content](https://github.com/caseif/jTelemetry/wiki/Specification#payload-content)
-  - [Magic Number](https://github.com/caseif/jTelemetry/wiki/Specification#magic-number)
-  - [Protocol Revision](https://github.com/caseif/jTelemetry/wiki/Specification#protocol-revision)
-  - [Data Entries](https://github.com/caseif/jTelemetry/wiki/Specification#data-entries)
-- [Payload Submission](https://github.com/caseif/jTelemetry/wiki/Specification#payload-submission)
-- [Server Responses](https://github.com/caseif/jTelemetry/wiki/Specification#server-responses)
+- [Payload Content](https://github.com/caseif/jTelemetry/wiki/Protocol-Specification#payload-content)
+  - [Magic Number](https://github.com/caseif/jTelemetry/wiki/Protocol-Specification#magic-number)
+  - [Protocol Revision](https://github.com/caseif/jTelemetry/wiki/Protocol-Specification#protocol-revision)
+  - [Data Entries](https://github.com/caseif/jTelemetry/wiki/Protocol-Specification#data-entries)
+- [Payload Submission](https://github.com/caseif/jTelemetry/wiki/Protocol-Specification#payload-submission)
+- [Server Responses](https://github.com/caseif/jTelemetry/wiki/Protocol-Specification#server-responses)
 
 ## Payload Content
 
