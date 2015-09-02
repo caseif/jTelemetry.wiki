@@ -8,6 +8,8 @@
   - [Data Entries](https://github.com/caseif/jTelemetry/wiki/Protocol-Specification#data-entries)
 - [Payload Submission](https://github.com/caseif/jTelemetry/wiki/Protocol-Specification#payload-submission)
 - [Server Responses](https://github.com/caseif/jTelemetry/wiki/Protocol-Specification#server-responses)
+  - [Client Error](https://github.com/caseif/jTelemetry/wiki/Protocol-Specification#client-error)
+  - [Server Error](https://github.com/caseif/jTelemetry/wiki/Protocol-Specification#server-error)
 
 ## Payload Content
 
