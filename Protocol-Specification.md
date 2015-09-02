@@ -38,8 +38,8 @@ Primitive types are defined as the following enum constants:
 - `SHORT` (2-byte signed integer)
 - `INT` (4-byte signed integer)
 - `LONG` (8-byte signed integer)
-- `FLOAT` (IEEE single-precision floating-point number)
-- `DOUBLE` (IEEE double-precision floating-point number)
+- `FLOAT` ([IEEE single-precision floating-point number](https://en.wikipedia.org/wiki/Single-precision_floating-point_format))
+- `DOUBLE` ([IEEE double-precision floating-point number](https://en.wikipedia.org/wiki/Double-precision_floating-point_format))
 
 The ordinal of each type is respective to its position in the above list, with `BOOLEAN` being ordinal value `0`.
 
