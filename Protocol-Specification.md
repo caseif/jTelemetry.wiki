@@ -15,7 +15,7 @@
 
 ### Magic number
 
-All protocol payloads are prefixed with the 4-byte magic number `0xB000B1E5`, because I'm a mature person.
+All protocol payloads are prefixed with the 4-byte magic number `0xB000B1E5`. If a packet does not begin with this value, it will be rejected by the server.
 
 ### Protocol Revision
 
