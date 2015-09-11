@@ -31,17 +31,19 @@ The first 4 bytes of all data entries are reserved to the respective ordinal of 
 
 #### Primitive Types
 
-Primitive types are defined as the following enum constants:
+Primitive types are defined as follows:
 
-- `BOOLEAN` (1-bit integer)
-- `BYTE` (1-byte signed integer)
-- `SHORT` (2-byte signed integer)
-- `INT` (4-byte signed integer)
-- `LONG` (8-byte signed integer)
-- `FLOAT` ([IEEE single-precision floating-point number](https://en.wikipedia.org/wiki/Single-precision_floating-point_format))
-- `DOUBLE` ([IEEE double-precision floating-point number](https://en.wikipedia.org/wiki/Double-precision_floating-point_format))
+| Ordinal | Name | Type |
+| ------- | ---- | ---- |
+| 0x00 | BOOLEAN | (1-bit integer) |
+| 0x01 | BYTE | (1-byte signed integer) |
+| 0x02 | SHORT | (2-byte signed integer) |
+| 0x03 | INT | (4-byte signed integer) |
+| 0x04 | LONG | (8-byte signed integer) |
+| 0x05 | FLOAT | ([IEEE single-precision floating-point number](https://en.wikipedia.org/wiki/Single-precision_floating-point_format)) |
+| 0x06 | DOUBLE | ([IEEE double-precision floating-point number](https://en.wikipedia.org/wiki/Double-precision_floating-point_format)) |
 
-The ordinal of each type is respective to its position in the above list, with `BOOLEAN` being ordinal value `0`.
+The ordinal of each type represents the byte associated with it.
 
 ##### Content
 
